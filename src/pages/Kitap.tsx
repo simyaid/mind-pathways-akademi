@@ -189,7 +189,6 @@ const Kitap = () => (
         <img src={kitapLogo} alt="Akademi Psikodiyalektik Kitap logosu" className="h-14 w-auto self-start" />
         <div className="text-sm text-muted-foreground sm:text-right">
           <p><span className="font-semibold text-navy-deep">Akademi Psikodiyalektik Kitap</span> · Yayıncı sertifika no 83813</p>
-          <p>Sayfa düzeni Mobius Psikodiyalektik</p>
         </div>
       </div>
     </section>
