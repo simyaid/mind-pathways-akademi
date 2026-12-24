@@ -54,7 +54,6 @@ const books: Book[] = [
       ["Kağıt", "2. Hamur"],
       ["Basım tarihi", "Ocak 2027"],
       ["ISBN", "978-625-91824-1-4"],
-      ["Satış fiyatı", "330 ₺"],
     ],
   },
   {
@@ -78,7 +77,6 @@ const books: Book[] = [
       ["Kağıt", "2. Hamur"],
       ["Basım tarihi", "Ocak 2027"],
       ["ISBN", "978-625-91824-0-7"],
-      ["Satış fiyatı", "295 ₺"],
     ],
   },
 ];
