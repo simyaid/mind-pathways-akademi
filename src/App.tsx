@@ -16,6 +16,7 @@ import Basvurular from "./pages/Basvurular";
 import Dersler from "./pages/Dersler";
 import KurslarListesi from "./pages/KurslarListesi";
 import Etkinlikler from "./pages/Etkinlikler";
+import Kitap from "./pages/Kitap";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -40,6 +41,7 @@ const App = () => (
             <Route path="/kurslar-listesi" element={<KurslarListesi />} />
             <Route path="/on-basvurular-listesi" element={<Basvurular />} />
             <Route path="/etkinlikler" element={<Etkinlikler />} />
+            <Route path="/kitap" element={<Kitap />} />
             <Route path="/iletisim" element={<Contact />} />
           </Route>
           <Route path="*" element={<NotFound />} />

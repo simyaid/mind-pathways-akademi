@@ -4,6 +4,7 @@ import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import akademiLogo from "@/assets/AkademiLogo.png";
+import kitapLogo from "@/assets/kitap/kitap-logo.png";
 
 const navItems = [
   { to: "/", label: "Ana Sayfa" },
@@ -24,6 +25,7 @@ const navItems = [
   },
   { to: "/ogreticiler", label: "Öğreticiler" },
   { to: "/etkinlikler", label: "Etkinlikler" },
+  { to: "/kitap", label: "Kitap", logo: kitapLogo },
   { to: "/iletisim", label: "İletişim" },
 ];
 
@@ -126,7 +128,11 @@ export const Navbar = () => {
                 >
                   {({ isActive }) => (
                     <>
-                      {item.label}
+                      {item.logo ? (
+                        <img src={item.logo} alt={item.label} className="h-7 w-auto" />
+                      ) : (
+                        item.label
+                      )}
                       {isActive && (
                         <span className="absolute left-4 right-4 -bottom-0.5 h-px bg-amber" />
                       )}
@@ -203,7 +209,11 @@ export const Navbar = () => {
                     )
                   }
                 >
-                  {item.label}
+                  {item.logo ? (
+                    <img src={item.logo} alt={item.label} className="h-8 w-auto" />
+                  ) : (
+                    item.label
+                  )}
                 </NavLink>
               )
             )}
